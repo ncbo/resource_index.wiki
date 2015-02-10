@@ -1,4 +1,4 @@
-This page describes the content of term co-occurrence data files for resources in the [NCBO Resource Index](http://www.bioontology.org/resources-index).
+This page describes the content of term co-occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).
 
 There are two data files for each resource in the Resource Index:
 

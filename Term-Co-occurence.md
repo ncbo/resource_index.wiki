@@ -1,0 +1,1 @@
+This page describes the content of term co-occurrence data files for resources in the [NCBO Resource Index](http://www.bioontology.org/resources-index).

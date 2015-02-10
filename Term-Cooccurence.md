@@ -1,6 +1,4 @@
-This page describes the content of term co-occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).
-
-There are two data files for each resource in the Resource Index:
+This page describes the content of term co-occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).  There are two data files for each resource in the Resource Index:
 
 **Co-frequency counts file**
 
@@ -19,15 +17,15 @@ Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
 
 Format: tab-delimited; column 1 = frequency count, column 2 = term, e.g.:
 
-     1 above knee amputation
-     1 abrasion
-     6 abscess
-     4 absence
-     3 absence of
-     4 absent
-     1 absolute
-    11 absorb
-     5 absorbing
+     1  above knee amputation
+     1  abrasion
+     6  abscess
+     4  absence
+     3  absence of
+     4  absent
+     1  absolute
+    11  absorb
+     5  absorbing
 
 All files are compressed using the gzip command.  To UNZIP a file, use the gunzip command:
 

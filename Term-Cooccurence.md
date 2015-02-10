@@ -29,5 +29,22 @@ Format: tab-delimited; column 1 = frequency count, column 2 = term, e.g.:
     11 absorb
      5 absorbing
 
+All files are compressed using the gzip command.  To UNZIP a file, use the gunzip command:
+
+    %> gunzip filename.tsv.gz
+
+Download links:
+<table>
+<tr>
+  <td><strong>Resource</strong></td>
+  <td>Co-frequency counts</td>
+  <td>Singleton frequency counts</td>
+</tr>
+<tr>
+  <td>Adverse Event Reporting System Data</td> 
+  <td><a href="http://www.bioontology.org/resource_index/cooccurrence/aers_1420762836_cofreqs_counts.tsv.gz">aers_1420762836_cofreqs_counts.tsv.gz</a></td>
+  <td><a href="http://www.bioontology.org/resource_index/cooccurrence/aers_1420762836_singlets_counts.tsv.gz">aers_1420762836_singlets_counts.tsv.gz</a></td>
+</tr>
+</table>
 
 For more information about medical term co-occurrence, please refer to the paper "Building the graph of medicine from millions of clinical narratives" by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.  [Website](http://www.nature.com/articles/sdata201432), [PDF](http://www.nature.com/articles/sdata201432.pdf)

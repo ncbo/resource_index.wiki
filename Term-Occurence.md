@@ -19,19 +19,6 @@ To follow is an example of the sample information file for the ArrayExpress reso
 
 A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used to calculate counts, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
 
-#### Co-frequency counts file
-
-Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
-
-     1  anaphylaxis  activities
-     3  anaphylaxis  activity
-     1  anaphylaxis  actual
-     3  anaphylaxis  additional
-     1  anaphylaxis  affect
-     8  anaphylaxis  after
-    13  anaphylaxis  against
-    18  anaphylaxis  allergic
-
 #### Singleton frequency counts file
 
 Format: tab-delimited; column 1 = frequency count, column 2 = term, e.g.:
@@ -45,6 +32,19 @@ Format: tab-delimited; column 1 = frequency count, column 2 = term, e.g.:
      1  absolute
     11  absorb
      5  absorbing
+
+#### Co-frequency counts file
+
+Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
+
+     1  anaphylaxis  activities
+     3  anaphylaxis  activity
+     1  anaphylaxis  actual
+     3  anaphylaxis  additional
+     1  anaphylaxis  affect
+     8  anaphylaxis  after
+    13  anaphylaxis  against
+    18  anaphylaxis  allergic
 
 All files are compressed using the gzip command.  To UNZIP a file, use the gunzip command:
 

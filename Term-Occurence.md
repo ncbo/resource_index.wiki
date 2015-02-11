@@ -9,7 +9,7 @@ There are three data files associated with each resource in the Resource Index.
 The sampling information file is a simple text file that contains:
 * resource acronym 
 * total number of documents in the resource
-* sample size used to calculate term singleton and co-frequency counts
+* sample size used to output term singleton and co-frequency counts
 
 To follow is an example of the sample information file for the ArrayExpress resource:
 

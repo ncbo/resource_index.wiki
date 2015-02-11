@@ -1,10 +1,25 @@
-This page describes the content of term co-occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).  
+This page describes the content of term occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).  
 
-For more information about how this sort of data could be used in research settings, refer to ["Building the graph of medicine from millions of clinical narratives"](http://www.nature.com/articles/sdata201432) by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.
+For more information about how this sort of data could be used in a research setting, refer to ["Building the graph of medicine from millions of clinical narratives"](http://www.nature.com/articles/sdata201432) by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.
 
-There are two data files for each resource in the Resource Index:
+### Data Files
+There are three data files associated with each resource in the Resource Index.
 
-**Co-frequency counts file**
+#### Sampling information file
+The sampling information file is a simple text file that contains:
+* resource acronym 
+* total number of documents in the resource
+* sample size used to calculate term singleton and co-frequency counts
+
+To follow is an example of the sample information file for the ArrayExpress resource:
+
+     Acronym: AE
+     Total documents: 48565  
+     Sample size: 1
+
+A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used to calculate counts, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
+
+#### Co-frequency counts file
 
 Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
 
@@ -17,7 +32,7 @@ Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
     13  anaphylaxis  against
     18  anaphylaxis  allergic
 
-**Singleton frequency counts file**
+#### Singleton frequency counts file
 
 Format: tab-delimited; column 1 = frequency count, column 2 = term, e.g.:
 
@@ -35,7 +50,7 @@ All files are compressed using the gzip command.  To UNZIP a file, use the gunzi
 
     %> gunzip filename.tsv.gz
 
-**Download links**
+### Download links
 
 Adverse Event Reporting System Data  
 AgingGenesDB (via NIF)  

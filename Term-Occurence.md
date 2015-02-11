@@ -17,7 +17,7 @@ To follow is an example of the sample information file for the ArrayExpress reso
      Total documents: 48565  
      Sample size: 1
 
-A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used to calculate counts, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
+A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
 
 #### Singleton frequency counts file
 

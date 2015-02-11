@@ -1,4 +1,8 @@
-This page describes the content of term co-occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).  There are two data files for each resource in the Resource Index:
+This page describes the content of term co-occurrence data files for the [NCBO Resource Index](http://www.bioontology.org/resources-index).  
+
+For more information about how this sort of data could be used in research settings, refer to ["Building the graph of medicine from millions of clinical narratives"](http://www.nature.com/articles/sdata201432) by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.
+
+There are two data files for each resource in the Resource Index:
 
 **Co-frequency counts file**
 
@@ -40,5 +44,3 @@ Adverse Event Reporting System Data
 Antibody Registry (via NIF)
 * [co-frequency counts](http://www.bioontology.org/resource_index/cooccurrence/abr_1420765245_cofreqs_counts.tsv.gz)
 * [singlets counts](http://www.bioontology.org/resource_index/cooccurrence/abr_1420765245_singlets_counts.tsv.gz)
-
-For more information about medical term co-occurrence, please refer to the paper "Building the graph of medicine from millions of clinical narratives" by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.  [Website](http://www.nature.com/articles/sdata201432), [PDF](http://www.nature.com/articles/sdata201432.pdf)

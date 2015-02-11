@@ -37,98 +37,51 @@ All files are compressed using the gzip command.  To UNZIP a file, use the gunzi
 
 **Download links**
 
-Adverse Event Reporting System Data
-
-AgingGenesDB (via NIF)
-
-Antibody Registry (via NIF)
-
-ArrayExpress
-
-ARRS GoldMiner
-
-AutDB (via NIF)
-
-BioGRID (via NIF)
-
-BioModels
-
-Biositemaps
-
-caArray
-
-caNanoLab
-
-Cell Centered Database (via NIF)
-
-CellImageLibrary (via NIF)
-
-ClinicalTrials.gov
-
-Conserved Domain Database
-
-Coriell Cell Repository (via NIF)
-
-CTD ChemDisease (via NIF)
-
-CTD ChemGene (via NIF)
-
-CTD DiseasePathway (via NIF)
-
-Database of Genotypes and Phenotypes
-
-Drug Related Gene Database (via NIF)
-
-DrugBank
-
-Entrez Gene (via NIF)
-
-GEMMA (via NIF)
-
-Gene Expression Omnibus DataSets
-
-GeneNetwork (via NIF)
-
-Integrated Disease View (via NIF)
-
-Integrated Videos (via NIF)
-
-InterNano Process Database
-
-MICAD
-
-ModelDB (via NIF)
-
-NIH RePORTER (via NIF)
-
-Online Mendelian Inheritance in Man
-
-Pathway Commons
-
-PDSP Ki database (via NIF)
-
-PharmGKB [Disease]
-
-PharmGKB [Drug]
-
-PharmGKB [Gene]
-
-PubChem
-
-PubMed
-
-PubMedHealth Drugs (via NIF)
-
-PubMedHealth Tests (via NIF)
-
-Reactome
-
-ResearchCrossroads
-
-Stanford Microarray Database
-
-ToxinDB (via NIF)
-
-UniProt KB
-
+Adverse Event Reporting System Data  
+AgingGenesDB (via NIF)  
+Antibody Registry (via NIF)  
+ArrayExpress  
+ARRS GoldMiner  
+AutDB (via NIF)  
+BioGRID (via NIF)  
+BioModels  
+Biositemaps  
+caArray  
+caNanoLab  
+Cell Centered Database (via NIF)  
+CellImageLibrary (via NIF)  
+ClinicalTrials.gov  
+Conserved Domain Database  
+Coriell Cell Repository (via NIF)  
+CTD ChemDisease (via NIF)  
+CTD ChemGene (via NIF)  
+CTD DiseasePathway (via NIF)  
+Database of Genotypes and Phenotypes  
+Drug Related Gene Database (via NIF)  
+DrugBank  
+Entrez Gene (via NIF)  
+GEMMA (via NIF)  
+Gene Expression Omnibus DataSets  
+GeneNetwork (via NIF)  
+Integrated Disease View (via NIF)  
+Integrated Videos (via NIF)  
+InterNano Process Database  
+MICAD  
+ModelDB (via NIF)  
+NIH RePORTER (via NIF)  
+Online Mendelian Inheritance in Man  
+Pathway Commons  
+PDSP Ki database (via NIF)  
+PharmGKB [Disease]  
+PharmGKB [Drug]  
+PharmGKB [Gene]  
+PubChem  
+PubMed  
+PubMedHealth Drugs (via NIF)  
+PubMedHealth Tests (via NIF)  
+Reactome  
+ResearchCrossroads  
+Stanford Microarray Database  
+ToxinDB (via NIF)  
+UniProt KB  
 WikiPathways

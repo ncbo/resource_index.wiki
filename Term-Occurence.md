@@ -9,13 +9,13 @@ There are three data files associated with each resource in the Resource Index.
 The sampling information file is a simple text file that contains:
 * resource acronym 
 * total number of documents in the resource
-* sample size used to output term singleton and co-frequency counts
+* sampling rate used to create term singleton and co-frequency counts
 
-To follow is an example of the sample information file for the ArrayExpress resource:
+The following is an example of the sample information file for the ArrayExpress resource:
 
      Acronym: AE
      Total documents: 48565  
-     Sample size: 1
+     Sampling rate: 1
 
 A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
 

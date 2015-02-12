@@ -20,7 +20,7 @@ To follow is an example of the sample information file for the ArrayExpress reso
 A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
 
 #### Singleton frequency counts file
-The singleton frequency counts data file indicates the total number of times dictionary terms appear in the documents for a particular resource.  In the example below, the term "above knee amputation" occurs once across the set of documents, "abscess" appears 6 times across the set of documents, etc.
+The singleton frequency counts data file indicates the total number of times dictionary terms occur in the documents for a particular resource.  In the example below, the term "above knee amputation" occurs once across the set of documents, "abscess" appears 6 times across the set of documents, etc.
 
      1  above knee amputation
      1  abrasion
@@ -32,11 +32,10 @@ The singleton frequency counts data file indicates the total number of times dic
     11  absorb
      5  absorbing
 
-File format: tab-delimited; column 1 = frequency count, column 2 = term.  Files are compressed using the gzip command.
+File format: tab-delimited; column 1 = frequency count, column 2 = term.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz
 
 #### Co-frequency counts file
-
-Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
+The co-frequency counts data file indicates the total number of pair-wise occurrences of dictionary terms in the documents for a particular resource.  In the example below, the terms "anaphylaxis" and "activity" occur 3 times across the set of documents, "anaphylaxis" and "allergic" appear 18 times across the set of documents, etc.
 
      1  anaphylaxis  activities
      3  anaphylaxis  activity
@@ -47,9 +46,7 @@ Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms, e.g.:
     13  anaphylaxis  against
     18  anaphylaxis  allergic
 
-All files are compressed using the gzip command.  To UNZIP a file, use the gunzip command:
-
-    %> gunzip filename.tsv.gz
+Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz
 
 ### Download links
 

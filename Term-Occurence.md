@@ -1,6 +1,6 @@
-The BioPortal team generates a dictionary of terms from preferred labels and synonyms across all ontologies in the [BioPortal application](http://bioportal.bioontology.org/).  We then output a set of data files indicating the number of times dictionary terms occur, both as singlets and in pairs, for each resource in the [NCBO Resource Index](http://www.bioontology.org/resources-index).  This page describes the content of the term occurrence data files.
+The BioPortal software generates a dictionary of terms from preferred labels and synonyms for all ontologies in the [BioPortal application](http://bioportal.bioontology.org/).  The software then creates a set of data files containing the number of times dictionary terms occur, both as singlets and in pairs, for each resource in the [NCBO Resource Index](http://www.bioontology.org/resources-index).  This page describes the content of these files.
 
-For more information about how this sort of data could be used in a research setting, refer to ["Building the graph of medicine from millions of clinical narratives"](http://www.nature.com/articles/sdata201432) by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.
+For more information about how this data could be used in a research setting, refer to ["Building the graph of medicine from millions of clinical narratives"](http://www.nature.com/articles/sdata201432) by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.
 
 ### Data Files
 There are three data files associated with each resource in the Resource Index.

@@ -5,19 +5,19 @@ For more information about how this data could be used in a research setting, re
 ### Data Files
 There are three data files associated with each resource in the Resource Index.
 
-#### Sampling information file
-The sampling information file is a simple text file that contains:
+#### Sampling rate file
+The sampling rate file is a simple text file that contains:
 * resource acronym 
 * total number of documents in the resource
 * sampling rate used to create term singleton and co-frequency counts
 
-The following is an example of the sample information file for the ArrayExpress resource:
+The following is an example of the sampling rate file for the ArrayExpress resource:
 
      Acronym: AE
      Total documents: 48565  
      Sampling rate: 1
 
-A sample size of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sample sizes larger than 1 indicate that a sampling technique is used, e.g., a sample size of 100 results in visitation of every 100th document in the resource.
+A sampling rate of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sampling rates larger than 1 indicate that counts are calculated from a subset of the resource documents.  For example, a sampling rate of 100 means that the system only visits one document out of every 100.
 
 #### Singleton frequency counts file
 The singleton frequency counts data file indicates the total number of times dictionary terms occur in the documents for a particular resource.  In the example below, the term "above knee amputation" occurs once across the set of documents, "abscess" appears 6 times across the set of documents, etc.

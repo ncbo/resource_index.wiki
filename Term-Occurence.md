@@ -2,7 +2,7 @@ The BioPortal software generates a dictionary of terms from preferred labels and
 
 For more information about how this data could be used in a research setting, refer to ["Building the graph of medicine from millions of clinical narratives"](http://www.nature.com/articles/sdata201432) by Samuel G. Finlayson, Paea LePendu, & Nigam H. Shah.
 
-### Data Files
+### Data files
 There are three data files associated with each resource in the Resource Index.
 
 #### Sampling rate file
@@ -50,51 +50,51 @@ Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms.  Files
 
 ### Download links
 
-Adverse Event Reporting System Data  
-AgingGenesDB (via NIF)  
-Antibody Registry (via NIF)  
-ArrayExpress  
-ARRS GoldMiner  
-AutDB (via NIF)  
-BioGRID (via NIF)  
-BioModels  
-Biositemaps  
-caArray  
-caNanoLab  
-Cell Centered Database (via NIF)  
-CellImageLibrary (via NIF)  
-ClinicalTrials.gov  
-Conserved Domain Database  
-Coriell Cell Repository (via NIF)  
-CTD ChemDisease (via NIF)  
-CTD ChemGene (via NIF)  
-CTD DiseasePathway (via NIF)  
-Database of Genotypes and Phenotypes  
-Drug Related Gene Database (via NIF)  
-DrugBank  
-Entrez Gene (via NIF)  
-GEMMA (via NIF)  
-Gene Expression Omnibus DataSets  
-GeneNetwork (via NIF)  
-Integrated Disease View (via NIF)  
-Integrated Videos (via NIF)  
-InterNano Process Database  
-MICAD  
-ModelDB (via NIF)  
+[Adverse Event Reporting System Data](http://www.bioontology.org/resource_index/cooccurrence/AERS/)  
+[AgingGenesDB (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/AGDB/)  
+[Antibody Registry (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/ABR/)  
+[ArrayExpress](http://www.bioontology.org/resource_index/cooccurrence/AE/)  
+[ARRS GoldMiner](http://www.bioontology.org/resource_index/cooccurrence/GM/)  
+[AutDB (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/AUTDB/)  
+[BioGRID (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/BGRD/)  
+[BioModels](http://www.bioontology.org/resource_index/cooccurrence/BIOM/)  
+[Biositemaps](http://www.bioontology.org/resource_index/cooccurrence/BSM/)  
+[caArray](http://www.bioontology.org/resource_index/cooccurrence/CARY/)  
+[caNanoLab](http://www.bioontology.org/resource_index/cooccurrence/CANANO/)  
+[Cell Centered Database (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/CCDB/)  
+[CellImageLibrary (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/CIL/)  
+[ClinicalTrials.gov](http://www.bioontology.org/resource_index/cooccurrence/CT/)  
+[Conserved Domain Database](http://www.bioontology.org/resource_index/cooccurrence/CDD/)  
+[Coriell Cell Repository (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/CCR/)  
+[CTD ChemDisease (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/CTDCD/)  
+[CTD ChemGene (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/CTDCG/)  
+[CTD DiseasePathway (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/CTDDP/)  
+[Database of Genotypes and Phenotypes](http://www.bioontology.org/resource_index/cooccurrence/GAP/)  
+[Drug Related Gene Database (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/DRGDB/)  
+[DrugBank](http://www.bioontology.org/resource_index/cooccurrence/DBK/)  
+[Entrez Gene (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/EG/)  
+[GEMMA (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/GEMMA/)  
+[Gene Expression Omnibus DataSets](http://www.bioontology.org/resource_index/cooccurrence/GEO/)  
+[GeneNetwork (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/GENET/)  
+[Integrated Disease View (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/IDV/)  
+[Integrated Videos (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/NIV/)  
+[InterNano Process Database](http://www.bioontology.org/resource_index/cooccurrence/INPD/)  
+[MICAD](http://www.bioontology.org/resource_index/cooccurrence/MICAD/)  
+[ModelDB (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/MDB/)  
 NIH RePORTER (via NIF)  
-Online Mendelian Inheritance in Man  
-Pathway Commons  
-PDSP Ki database (via NIF)  
-PharmGKB [Disease]  
-PharmGKB [Drug]  
-PharmGKB [Gene]  
-PubChem  
+[Online Mendelian Inheritance in Man](http://www.bioontology.org/resource_index/cooccurrence/OMIM/)  
+[Pathway Commons](http://www.bioontology.org/resource_index/cooccurrence/PC/)  
+[PDSP Ki database (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/PDSP/)  
+[PharmGKB [Disease]](http://www.bioontology.org/resource_index/cooccurrence/PGDI/)  
+[PharmGKB [Drug]](http://www.bioontology.org/resource_index/cooccurrence/PGDR/)  
+[PharmGKB [Gene]](http://www.bioontology.org/resource_index/cooccurrence/PGGE/)  
+[PubChem](http://www.bioontology.org/resource_index/cooccurrence/PCM/)  
 PubMed  
-PubMedHealth Drugs (via NIF)  
-PubMedHealth Tests (via NIF)  
-Reactome  
-ResearchCrossroads  
-Stanford Microarray Database  
-ToxinDB (via NIF)  
-UniProt KB  
-WikiPathways
+[PubMedHealth Drugs (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/PMH/)  
+[PubMedHealth Tests (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/PMHT/)  
+[Reactome](http://www.bioontology.org/resource_index/cooccurrence/REAC/)  
+[ResearchCrossroads](http://www.bioontology.org/resource_index/cooccurrence/RXRD/)  
+[Stanford Microarray Database](http://www.bioontology.org/resource_index/cooccurrence/SMD/)  
+[ToxinDB (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/TOXIN/)  
+[UniProt KB](http://www.bioontology.org/resource_index/cooccurrence/UPKB/)  
+[WikiPathways](http://www.bioontology.org/resource_index/cooccurrence/WP/)

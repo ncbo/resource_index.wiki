@@ -48,7 +48,7 @@ The co-frequency data file contains the total number of pair-wise occurrences of
 
 Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz
 
-### Download links
+### Resource Index data file directories
 
 [Adverse Event Reporting System Data](http://www.bioontology.org/resource_index/cooccurrence/AERS/)  
 [AgingGenesDB (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/AGDB/)  

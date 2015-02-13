@@ -20,7 +20,7 @@ The following is an example of the sampling rate file for the ArrayExpress resou
 A sampling rate of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sampling rates larger than 1 indicate that counts are calculated from a subset of the resource documents.  For example, a sampling rate of 100 means that the system only visits one document out of every 100.
 
 #### Singleton frequency counts file
-The singleton frequency counts data file indicates the total number of times dictionary terms occur in the documents for a particular resource.  In the example below, the term "above knee amputation" occurs once across the set of documents, "abscess" appears 6 times across the set of documents, etc.
+The singleton frequency data file contains the total number of times dictionary terms occur in the documents for a particular resource.  In the example below, the term "above knee amputation" occurs once across the set of documents, "abscess" appears 6 times across the set of documents, etc.
 
      1  above knee amputation
      1  abrasion
@@ -35,7 +35,7 @@ The singleton frequency counts data file indicates the total number of times dic
 File format: tab-delimited; column 1 = frequency count, column 2 = term.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz
 
 #### Co-frequency counts file
-The co-frequency counts data file indicates the total number of pair-wise occurrences of dictionary terms in the documents for a particular resource.  In the example below, the terms "anaphylaxis" and "activity" occur 3 times across the set of documents, "anaphylaxis" and "allergic" appear 18 times across the set of documents, etc.
+The co-frequency data file contains the total number of pair-wise occurrences of dictionary terms in the documents for a particular resource.  In the example below, the pair of terms "anaphylaxis" and "activity" occur in 3 documents of the resource, the pair "anaphylaxis" and "allergic" occur in 18 documents, etc.
 
      1  anaphylaxis  activities
      3  anaphylaxis  activity

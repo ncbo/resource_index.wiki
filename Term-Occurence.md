@@ -17,7 +17,7 @@ The following is an example of the sampling rate file for the ArrayExpress resou
      Total documents: 48565  
      Sampling rate: 1
 
-A sampling rate of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sampling rates larger than 1 indicate that counts are calculated from a subset of the resource documents.  For example, a sampling rate of 100 means that the system only visits one document out of every 100.
+A sampling rate of 1 means that every document in the resource is visited during calculation of term singleton and co-frequency counts.  Sampling rates larger than 1 indicate that counts are calculated from a subset of documents.  For example, a sampling rate of 100 means that the system only visits one document out of every 100.
 
 #### Singleton frequency counts file
 The singleton frequency data file contains the total number of times dictionary terms occur in the documents for a particular resource.  In the example below, the term "above knee amputation" occurs once across the set of documents, "abscess" appears 6 times across the set of documents, etc.

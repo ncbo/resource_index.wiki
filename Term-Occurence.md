@@ -114,4 +114,6 @@ In the following example excerpt from the mapping file, the term CELL appears in
      CELL  SNMI     http://purl.bioontology.org/ontology/STY/T025
      CELL  SNOMEDCT http://purl.bioontology.org/ontology/SNOMEDCT/362837007
 
-Format: tab-delimited; column 1 = term, column 2 = ontology acronym, column 3 = class ID.  File is compressed using the gzip command.  To UNZIP, use the gunzip command: gunzip labels_to_classes.tsv.gz.
+Format: tab-delimited; column 1 = term, column 2 = ontology acronym, column 3 = class ID.  File is compressed using the gzip command.  To UNZIP, use the gunzip command: gunzip labels_to_classes.tsv.
+
+[**Download mapping file**](http://www.bioontology.org/resource_index/cooccurrence/labels_to_classes.tsv.gz)

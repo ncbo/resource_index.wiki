@@ -104,7 +104,7 @@ In addition to the singleton and co-frequency counts of dictionary terms provide
 
 The mapping file contains an alphabetically sorted list of all terms (preferred labels and synonyms) in the BioPortal application.  Each row contains a term, the ontology in which the term appears, and the corresponding class ID for the term.
 
-In the following example excerpt from the mapping file, the term CELL appears in the [BIRNLEX ontology](http://bioportal.bioontology.org/ontologies/BIRNLEX/?p=classes&conceptid=http%3A%2F%2Fbioontology.org%2Fprojects%2Fontologies%2Fbirnlex%23birnlex_12&jump_to_nav=true) with class ID http://bioontology.org/projects/ontologies/birnlex#birnlex_12.  CELL also appears in the [RXNORM ontology](http://bioportal.bioontology.org/ontologies/RXNORM/?p=classes&conceptid=http%3A%2F%2Fpurl.bioontology.org%2Fontology%2FSTY%2FT025&jump_to_nav=true) with class ID http://purl.bioontology.org/ontology/STY/T025, etc.
+In the following example excerpt from the mapping file, the term CELL appears in the [BIRNLEX ontology](http://bioportal.bioontology.org/ontologies/BIRNLEX/?p=classes&conceptid=http%3A%2F%2Fbioontology.org%2Fprojects%2Fontologies%2Fbirnlex%23birnlex_12&jump_to_nav=true) with class ID *ht<span>tp://</span>bioontology.org/projects/ontologies/birnlex#birnlex_12*.  CELL also appears in the [RXNORM ontology](http://bioportal.bioontology.org/ontologies/RXNORM/?p=classes&conceptid=http%3A%2F%2Fpurl.bioontology.org%2Fontology%2FSTY%2FT025&jump_to_nav=true) with class ID *ht<span>tp://</span>purl.bioontology.org/ontology/STY/T025*, etc.
 
      CELL  BIRNLEX  http://bioontology.org/projects/ontologies/birnlex#birnlex_12
      CELL  RXNORM   http://purl.bioontology.org/ontology/STY/T025

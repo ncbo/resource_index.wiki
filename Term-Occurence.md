@@ -32,7 +32,7 @@ The singleton frequency data file contains the total number of times dictionary 
     11  absorb
      5  absorbing
 
-File format: tab-delimited; column 1 = frequency count, column 2 = term.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz
+File format: tab-delimited; column 1 = frequency count, column 2 = term.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz.
 
 #### Co-frequency counts file
 The co-frequency data file contains the total number of pair-wise occurrences of dictionary terms in the documents for a particular resource.  In the example below, the pair of terms "anaphylaxis" and "activity" occur in 3 documents of the resource, the pair "anaphylaxis" and "allergic" occur in 18 documents, etc.
@@ -46,7 +46,7 @@ The co-frequency data file contains the total number of pair-wise occurrences of
     13  anaphylaxis  against
     18  anaphylaxis  allergic
 
-Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz
+Format: tab-delimited; column 1 = frequency count, columns 2 & 3 = terms.  Files are compressed using the gzip command.  To UNZIP a file, use the gunzip command: gunzip filename.tsv.gz.
 
 ### Resource Index data file directories
 
@@ -98,3 +98,20 @@ PubMed
 [ToxinDB (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/TOXIN/)  
 [UniProt KB](http://www.bioontology.org/resource_index/cooccurrence/UPKB/)  
 [WikiPathways](http://www.bioontology.org/resource_index/cooccurrence/WP/)
+
+### Converting terms to classes
+In addition to the singleton and co-frequency counts of dictionary terms provided in the data files above, researchers may wish to calculate counts for occurrences of ontology classes.  To assist in this calculation, the BioPortal software generates a file that maps dictionary terms to their corresponding classes.
+
+The mapping file contains an alphabetically sorted list of all terms (preferred labels and synonyms) in the BioPortal application.  Each row contains a term, the ontology in which the term appears, and the corresponding class ID for the term.
+
+In the following example excerpt from the mapping file, the term CELL appears in the [BIRNLEX ontology](http://bioportal.bioontology.org/ontologies/BIRNLEX/?p=classes&conceptid=http%3A%2F%2Fbioontology.org%2Fprojects%2Fontologies%2Fbirnlex%23birnlex_12&jump_to_nav=true) with class ID http://bioontology.org/projects/ontologies/birnlex#birnlex_12.  CELL also appears in the [RXNORM ontology](http://bioportal.bioontology.org/ontologies/RXNORM/?p=classes&conceptid=http%3A%2F%2Fpurl.bioontology.org%2Fontology%2FSTY%2FT025&jump_to_nav=true) with class ID http://purl.bioontology.org/ontology/STY/T025, etc.
+
+     CELL  BIRNLEX  http://bioontology.org/projects/ontologies/birnlex#birnlex_12
+     CELL  RXNORM   http://purl.bioontology.org/ontology/STY/T025
+     CELL  SAO      http://ccdb.ucsd.edu/SAO/1.2#sao1813327414
+     CELL  SCTSPA   http://purl.bioontology.org/ontology/STY/T025
+     CELL  SIO      http://semanticscience.org/resource/SIO_010001
+     CELL  SNMI     http://purl.bioontology.org/ontology/STY/T025
+     CELL  SNOMEDCT http://purl.bioontology.org/ontology/SNOMEDCT/362837007
+
+Format: tab-delimited; column 1 = term, column 2 = ontology acronym, column 3 = class ID.  File is compressed using the gzip command.  To UNZIP, use the gunzip command: gunzip labels_to_classes.tsv.gz.

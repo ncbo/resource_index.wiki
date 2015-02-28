@@ -89,7 +89,7 @@ NIH RePORTER (via NIF)
 [PharmGKB [Drug]](http://www.bioontology.org/resource_index/cooccurrence/PGDR/)  
 [PharmGKB [Gene]](http://www.bioontology.org/resource_index/cooccurrence/PGGE/)  
 [PubChem](http://www.bioontology.org/resource_index/cooccurrence/PCM/)  
-PubMed  
+[PubMed](http://www.bioontology.org/resource_index/cooccurrence/PM/)  
 [PubMedHealth Drugs (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/PMH/)  
 [PubMedHealth Tests (via NIF)](http://www.bioontology.org/resource_index/cooccurrence/PMHT/)  
 [Reactome](http://www.bioontology.org/resource_index/cooccurrence/REAC/)  
